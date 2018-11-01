@@ -2,6 +2,7 @@
 Welcome to the Technical Guide to level Editing 
 
 ## Basic Layer Setup
+In order to create a functional layer on your level there are a number of steps that must be taken
 ### Step 1: Create the Parent
 * Create an Empty Game Object in the editor.
 * Tag this object with the "Layer Root" tag, and give it a name.
