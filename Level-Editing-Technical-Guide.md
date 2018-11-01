@@ -9,10 +9,10 @@ Create an Empty Game Object in the editor.Tag this object with the "Layer Root' 
 Add the Layer Fixed Script Component to the new Layer Root. The index value should match the index specified in the name. There are a number of features present on the layer fixed script that should make your editing job easier.     
 
 ### Step 3: Add Geometry
-Most collidable geometry should function on the layer as a platform or obstacle. The geometry should be parented to the layer root and have a value of zero on it's local z axis. If this is not the case the player will not properly align with the layer.
+Most collidable geometry should function on the layer as a platform or obstacle. The geometry should be parented to the layer root and have a value of zero on it's local z axis. If this is not the case the player will not properly align with the layer. Geometry should be larger than the player to prevent any collision errors.
 
 ## Limiting Player Movement
-To prevent the player from swapping to layers that do not exist we have a "blocking volume" prefab available. This volume is visible in editor, but not in game. It can be parented to a layer in front of or behind the geometry the outermost layer to block player movement. Alternatively, there is a Layer Fixed component present on the prefab that can be enabled. Geometry should be larger than the player to prevent any collision errors. 
+To prevent the player from swapping to layers that do not exist we have a "blocking volume" prefab available. This volume is visible in editor, but not in game. It on the outermost layer, this volume can be parented in front or behind the traversable geometry to block player movement. Alternatively, there is a Layer Fixed component present on the prefab that can be enabled. 
 
 ## Death, Damage and Checkpoints
 
