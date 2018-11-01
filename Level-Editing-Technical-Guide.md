@@ -3,7 +3,7 @@ Welcome to the Technical Guide to level Editing
 
 ## Basic Layer Setup
 ### Step 1: Crate the Parent
-Create an Empty Game Object in the editor.Tag this object with the "Layer Root' tag, and give it a name. As of 11/1/18 the standard naming convention is "layer (<index>)." For example "Layer (0)" 
+Create an Empty Game Object in the editor.Tag this object with the "Layer Root' tag, and give it a name. As of 11/1/18 the standard naming convention is "layer ([index])." For example "Layer (0)" 
 
 ### Step 2: Add the Code
 Add the Layer Fixed Script Component to the new Layer Root. The index value should match the index specified in the name. There are a number of features present on the layer fixed script that should make your editing job easier.     
